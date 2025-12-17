@@ -1,1 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Shopee OAuth Callback</title>
+</head>
+<body>
+  <h2>Shopee Authorization Result</h2>
+  <pre id="result"></pre>
+
+  <script>
+    const params = Object.fromEntries(new URLSearchParams(window.location.search));
+    document.getElementById("result").textContent =
+      JSON.stringify(params, null, 2);
+  </script>
+</body>
+</html>
 
